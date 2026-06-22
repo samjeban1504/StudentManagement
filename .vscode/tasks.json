@@ -1,0 +1,13 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "npm",
+			"script": "dev",
+			"path": "student-crud-frontend",
+			"problemMatcher": [],
+			"label": "npm: dev - student-crud-frontend",
+			"detail": "vite"
+		}
+	]
+}
